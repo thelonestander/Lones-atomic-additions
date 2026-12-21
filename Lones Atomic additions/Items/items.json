@@ -73,7 +73,7 @@
   "name": {
     "str": "irradiated red meat"
   },
-  "description": "A chunk of red meat contaminated by radiation. Its flesh has an unnatural reddish glow, and its smell is vaguely metallic. Eating it might not be the best idea.",
+  "description": "A chunk of red meat contaminated by radiation. Its flesh has an unnatural reddish glow, and its smell is vaguely metallic. You can eat this as it was cooked by the radiation.",
   "weight": "250 g",
   "volume": "250 ml",
   "price": 0,
@@ -81,12 +81,12 @@
   "color": "light_red",
   "material": [ "flesh" ],
   "comestible_type": "FOOD",
-  "calories": 250,
+  "calories": 450,
   "quench": -2,
   "fun": 10,
   "healthy": 5,
   "spoils_in": "0 hours",
-  "container": "bag_zipper",
-  "flags": [ "RAW", "CARNIVORE_OK" ]
+  "vitamins": [ [ "vitA", 2 ], [ "calcium", 2 ], [ "iron", 6 ], [ "vitB", 36 ], [ "meat_allergen", 1 ] ],
+  "container": "bag_zipper"
 }
   ]
