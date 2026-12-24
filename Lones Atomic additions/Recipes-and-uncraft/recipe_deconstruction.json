@@ -45,6 +45,39 @@
   },
 
   {
+    "result": "atomic_thermal_cooling",
+    "type": "uncraft",
+    "time": "30 s",
+    "components": [
+      [ [ "rag", 10 ] ],
+      [ [ "e_scrap", 4 ] ],
+      [ [ "plut_cell", 4 ] ]
+    ]
+  },
+
+  {
+    "result": "atomic_thermal_cooling_mask",
+    "type": "uncraft",
+    "time": "30 s",
+    "components": [
+      [ [ "rag", 1 ] ],
+      [ [ "e_scrap", 1 ] ],
+      [ [ "plut_cell", 2 ] ]
+    ]
+  },
+
+  {
+    "result": "atomic_thermal_cooling_suit",
+    "type": "uncraft",
+    "time": "30 s",
+    "components": [
+      [ [ "rag", 10 ] ],
+      [ [ "e_scrap", 4 ] ],
+      [ [ "plut_cell", 4 ] ]
+    ]
+  },
+
+  {
     "result": "atomic_electric_blanket",
     "type": "uncraft",
     "time": "30 s",

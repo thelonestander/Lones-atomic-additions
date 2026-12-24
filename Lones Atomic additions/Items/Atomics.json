@@ -168,6 +168,81 @@
     }
   },
   {
+    "id": "atomic_thermal_cooling",
+    "copy-from": "thermal_cooling",
+    "type": "TOOL_ARMOR",
+    "name": { "str": "atomic liquid cooling outfit" },
+    "description": "A full-body liquid cooling outfit with an internal atomic battery. It includes a built-in thermometer and keeps you at an ideal temperature when activated.",
+    "flags": [ "VARSIZE", "SKINTIGHT", "TRADER_AVOID", "ONLY_ONE", "THERMOMETER", "NO_UNLOAD", "NO_RELOAD" ],
+    "use_action": {
+      "type": "transform",
+      "msg": "You activate your %s.",
+      "target": "atomic_thermal_cooling_on",
+      "active": true
+    }
+  },
+  {
+    "id": "atomic_thermal_cooling_on",
+    "copy-from": "thermal_cooling_on",
+    "type": "TOOL_ARMOR",
+    "name": { "str": "atomic liquid cooling outfit (on)", "str_pl": "atomic liquid cooling outfits (on)" },
+    "description": "This atomic-powered liquid cooling outfit is on, keeping you at an ideal temperature. Its built-in thermometer remains functional.",
+    "flags": [ "VARSIZE", "SKINTIGHT", "TRADER_AVOID", "ONLY_ONE", "THERMOMETER", "NO_UNLOAD", "NO_RELOAD" ],
+    "power_draw": 0,
+    "revert_to": "atomic_thermal_cooling",
+    "use_action": { "type": "transform", "menu_text": "Turn off", "msg": "Your %s deactivates.", "target": "atomic_thermal_cooling" }
+  },
+  {
+    "id": "atomic_thermal_cooling_mask",
+    "copy-from": "thermal_cooling_mask",
+    "type": "TOOL_ARMOR",
+    "name": { "str": "atomic liquid cooling balaclava" },
+    "description": "A liquid cooling balaclava with an internal atomic battery. It includes a built-in thermometer and keeps your head and face at an ideal temperature when activated.",
+    "flags": [ "VARSIZE", "SKINTIGHT", "TRADER_AVOID", "ONLY_ONE", "THERMOMETER", "NO_UNLOAD", "NO_RELOAD" ],
+    "use_action": {
+      "type": "transform",
+      "msg": "You activate your %s.",
+      "target": "atomic_thermal_cooling_mask_on",
+      "active": true
+    }
+  },
+  {
+    "id": "atomic_thermal_cooling_mask_on",
+    "copy-from": "thermal_cooling_mask_on",
+    "type": "TOOL_ARMOR",
+    "name": { "str": "atomic liquid cooling balaclava (on)" },
+    "description": "This atomic-powered liquid cooling balaclava is on, keeping your head and face at an ideal temperature. Its built-in thermometer remains functional.",
+    "flags": [ "VARSIZE", "SKINTIGHT", "TRADER_AVOID", "ONLY_ONE", "THERMOMETER", "NO_UNLOAD", "NO_RELOAD" ],
+    "power_draw": 0,
+    "revert_to": "atomic_thermal_cooling_mask",
+    "use_action": { "type": "transform", "menu_text": "Turn off", "msg": "Your %s deactivates.", "target": "atomic_thermal_cooling_mask" }
+  },
+  {
+    "id": "atomic_thermal_cooling_suit",
+    "copy-from": "thermal_cooling_suit",
+    "type": "TOOL_ARMOR",
+    "name": { "str": "atomic liquid cooling suit" },
+    "description": "A liquid cooling bodysuit with an internal atomic battery. It includes a built-in thermometer and keeps your body at an ideal temperature when activated.",
+    "flags": [ "VARSIZE", "SKINTIGHT", "TRADER_AVOID", "ONLY_ONE", "THERMOMETER", "NO_UNLOAD", "NO_RELOAD" ],
+    "use_action": {
+      "type": "transform",
+      "msg": "You activate your %s.",
+      "target": "atomic_thermal_cooling_suit_on",
+      "active": true
+    }
+  },
+  {
+    "id": "atomic_thermal_cooling_suit_on",
+    "copy-from": "thermal_cooling_suit_on",
+    "type": "TOOL_ARMOR",
+    "name": { "str": "atomic liquid cooling suit (on)", "str_pl": "atomic liquid cooling suits (on)" },
+    "description": "This atomic-powered liquid cooling suit is on, keeping your body at an ideal temperature. Its built-in thermometer remains functional.",
+    "flags": [ "VARSIZE", "SKINTIGHT", "TRADER_AVOID", "ONLY_ONE", "THERMOMETER", "NO_UNLOAD", "NO_RELOAD" ],
+    "power_draw": 0,
+    "revert_to": "atomic_thermal_cooling_suit",
+    "use_action": { "type": "transform", "menu_text": "Turn off", "msg": "Your %s deactivates.", "target": "atomic_thermal_cooling_suit" }
+  },
+  {
     "id": "atomic_electric_blanket",
     "type": "TOOL_ARMOR",
     "category": "clothing",
