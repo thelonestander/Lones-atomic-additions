@@ -5,7 +5,7 @@
 ASK FOR PERMISSION TO USE OR EDIT OR COPY ANYTHING IN THIS MOD OR MY OTHER MODS I DO NOT WANT TO DMCA ANYONE
 
 
-Atomic Additions — Atomic Gear for the apocolypse!
+Atomic Additions — Atomic Gear for the apocalypse!
 Atomic Additions expands BN by adding a full suite of battery‑free, atomic gear! PLUS! A sub mod for cata++ for another cool atomic item! Not found in the base mod but with cata++!
 
 Featured Additions:
